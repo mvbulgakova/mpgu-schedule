@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:02:25+03:00",
+  "updated_at": "2026-12-10T19:20:48+03:00",
   "codes": {
     "938202": [
       {
@@ -174,6 +174,19 @@
         "vpp": false
       },
       {
+        "list": "000000944",
+        "position": 681,
+        "score_total": 203,
+        "consent": false,
+        "priority_pz": 10,
+        "bvi": false,
+        "status": "",
+        "vpp": false,
+        "cons_above": 220,
+        "vpp_above": 0,
+        "sim_above": 4
+      },
+      {
         "list": "000000532",
         "position": 2313,
         "score_total": 203,
@@ -197,34 +210,11 @@
         "vpp": false
       },
       {
-        "list": "000000944",
-        "position": 681,
-        "score_total": 203,
-        "consent": false,
-        "priority_pz": 10,
-        "bvi": false,
-        "status": "",
-        "vpp": false,
-        "cons_above": 220,
-        "vpp_above": 0,
-        "sim_above": 4
-      },
-      {
         "list": "000000791",
         "position": 614,
         "score_total": 203,
         "consent": false,
         "priority_pz": 6,
-        "bvi": false,
-        "status": "",
-        "vpp": false
-      },
-      {
-        "list": "000000535",
-        "position": 1197,
-        "score_total": 203,
-        "consent": false,
-        "priority_pz": 11,
         "bvi": false,
         "status": "",
         "vpp": false
@@ -243,6 +233,16 @@
         "sim_above": 7
       },
       {
+        "list": "000000535",
+        "position": 1197,
+        "score_total": 203,
+        "consent": false,
+        "priority_pz": 11,
+        "bvi": false,
+        "status": "",
+        "vpp": false
+      },
+      {
         "list": "000000703",
         "position": 629,
         "score_total": 203,
@@ -251,6 +251,19 @@
         "bvi": false,
         "status": "",
         "vpp": false
+      },
+      {
+        "list": "000000564",
+        "position": 2663,
+        "score_total": 203,
+        "consent": false,
+        "priority_pz": 2,
+        "bvi": false,
+        "status": "",
+        "vpp": false,
+        "cons_above": 622,
+        "vpp_above": 0,
+        "sim_above": 17
       },
       {
         "list": "000000584",
@@ -274,19 +287,6 @@
         "bvi": false,
         "status": "",
         "vpp": false
-      },
-      {
-        "list": "000000564",
-        "position": 2663,
-        "score_total": 203,
-        "consent": false,
-        "priority_pz": 2,
-        "bvi": false,
-        "status": "",
-        "vpp": false,
-        "cons_above": 622,
-        "vpp_above": 0,
-        "sim_above": 17
       },
       {
         "list": "000000538",
@@ -441,19 +441,6 @@
         "sim_above": 0
       },
       {
-        "list": "000000532",
-        "position": 903,
-        "score_total": 254,
-        "consent": true,
-        "priority_pz": 1,
-        "bvi": false,
-        "status": "",
-        "vpp": false,
-        "cons_above": 156,
-        "vpp_above": 0,
-        "sim_above": 0
-      },
-      {
         "list": "000000729",
         "position": 209,
         "score_total": 254,
@@ -463,6 +450,19 @@
         "status": "",
         "vpp": false,
         "cons_above": 31,
+        "vpp_above": 0,
+        "sim_above": 0
+      },
+      {
+        "list": "000000532",
+        "position": 903,
+        "score_total": 254,
+        "consent": true,
+        "priority_pz": 1,
+        "bvi": false,
+        "status": "",
+        "vpp": false,
+        "cons_above": 156,
         "vpp_above": 0,
         "sim_above": 0
       },
@@ -558,54 +558,6 @@
         "cons_above": 108,
         "vpp_above": 0,
         "sim_above": 3
-      }
-    ],
-    "938772": [
-      {
-        "list": "000000620",
-        "position": 24,
-        "score_total": 271,
-        "consent": true,
-        "priority_pz": 2,
-        "bvi": false,
-        "status": "",
-        "vpp": false,
-        "cons_above": 14,
-        "vpp_above": 0,
-        "sim_above": 0
-      },
-      {
-        "list": "000000623",
-        "position": 13,
-        "score_total": 271,
-        "consent": false,
-        "priority_pz": 1,
-        "bvi": false,
-        "status": "",
-        "vpp": false
-      },
-      {
-        "list": "000000596",
-        "position": 37,
-        "score_total": 271,
-        "consent": true,
-        "priority_pz": 1,
-        "bvi": false,
-        "status": "",
-        "vpp": false,
-        "cons_above": 20,
-        "vpp_above": 0,
-        "sim_above": 0
-      },
-      {
-        "list": "000000599",
-        "position": 21,
-        "score_total": 271,
-        "consent": false,
-        "priority_pz": 2,
-        "bvi": false,
-        "status": "",
-        "vpp": false
       }
     ],
     "937943": [
@@ -716,6 +668,54 @@
         "cons_above": 224,
         "vpp_above": 0,
         "sim_above": 0
+      }
+    ],
+    "938772": [
+      {
+        "list": "000000620",
+        "position": 24,
+        "score_total": 271,
+        "consent": true,
+        "priority_pz": 2,
+        "bvi": false,
+        "status": "",
+        "vpp": false,
+        "cons_above": 14,
+        "vpp_above": 0,
+        "sim_above": 0
+      },
+      {
+        "list": "000000623",
+        "position": 13,
+        "score_total": 271,
+        "consent": false,
+        "priority_pz": 1,
+        "bvi": false,
+        "status": "",
+        "vpp": false
+      },
+      {
+        "list": "000000596",
+        "position": 37,
+        "score_total": 271,
+        "consent": true,
+        "priority_pz": 1,
+        "bvi": false,
+        "status": "",
+        "vpp": false,
+        "cons_above": 20,
+        "vpp_above": 0,
+        "sim_above": 0
+      },
+      {
+        "list": "000000599",
+        "position": 21,
+        "score_total": 271,
+        "consent": false,
+        "priority_pz": 2,
+        "bvi": false,
+        "status": "",
+        "vpp": false
       }
     ],
     "938000": [
@@ -921,6 +921,38 @@
         "vpp": false
       }
     ],
+    "938329": [
+      {
+        "list": "000000621",
+        "position": 28,
+        "score_total": 129,
+        "consent": false,
+        "priority_pz": 1,
+        "bvi": false,
+        "status": "",
+        "vpp": false
+      },
+      {
+        "list": "000000919",
+        "position": 56,
+        "score_total": 129,
+        "consent": false,
+        "priority_pz": 3,
+        "bvi": false,
+        "status": "",
+        "vpp": false
+      },
+      {
+        "list": "000000603",
+        "position": 78,
+        "score_total": 129,
+        "consent": false,
+        "priority_pz": 2,
+        "bvi": false,
+        "status": "",
+        "vpp": false
+      }
+    ],
     "938184": [
       {
         "list": "000000514",
@@ -986,38 +1018,6 @@
         "cons_above": 124,
         "vpp_above": 0,
         "sim_above": 1
-      }
-    ],
-    "938329": [
-      {
-        "list": "000000621",
-        "position": 28,
-        "score_total": 129,
-        "consent": false,
-        "priority_pz": 1,
-        "bvi": false,
-        "status": "",
-        "vpp": false
-      },
-      {
-        "list": "000000919",
-        "position": 56,
-        "score_total": 129,
-        "consent": false,
-        "priority_pz": 3,
-        "bvi": false,
-        "status": "",
-        "vpp": false
-      },
-      {
-        "list": "000000603",
-        "position": 78,
-        "score_total": 129,
-        "consent": false,
-        "priority_pz": 2,
-        "bvi": false,
-        "status": "",
-        "vpp": false
       }
     ],
     "939620": [
